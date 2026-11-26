@@ -493,7 +493,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
   obstaclePrefab: {fileID: 6037305776014520280, guid: 9f5dcc9b909a64f6f8a7b16d3fd28687, type: 3}
-  SpawnObstickles: 0
+  SpawnObstickles: 1
 --- !u!114 &301543192
 MonoBehaviour:
   m_ObjectHideFlags: 0
