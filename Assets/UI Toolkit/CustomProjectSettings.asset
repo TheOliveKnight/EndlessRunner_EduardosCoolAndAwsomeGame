@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc838396188f54d67b26063cc94a4c61, type: 3}
+  m_Name: CustomProjectSettings
+  m_EditorClassIdentifier: Assembly-CSharp::CustomProjectSettings
+  defaultInfiniteRun: 1
+  timedModeDurationSeconds: 60
+  gameTitle: Geometry Slide
+  infiniteModeLabel: Infinite Run
+  timedModeLabel: 1-Minute Run
+  startButtonText: Start
+  coinsTextPrefix: 'Coins Collected:'
+  infiniteTimerText: 'Time in Seconds:'
+  timedModeTimerText: 'Seconds Remaining:'
+  canvasBackgroundColor: {r: 0.29803923, g: 0.29803923, b: 0.29803923, a: 0}
+  primaryPanelYellow: {r: 1, g: 0.9019608, b: 0.16078432, a: 1}
+  panelHighlightBevel: {r: 1, g: 0.9607843, b: 0.50980395, a: 1}
+  panelShadowBevel: {r: 0.9019608, g: 0.74509805, b: 0.078431375, a: 1}
+  cornerBoxCyan: {r: 0.16078432, g: 0.9490196, b: 0.92156863, a: 1}
+  cornerDiamondGray: {r: 0.5882353, g: 0.5882353, b: 0.5882353, a: 1}
+  outlineAndTextBlack: {r: 0, g: 0, b: 0, a: 1}
+  mainOutlineWidth: 4
+  diamondOutlineWidth: 2.5
+  panelCornerRadius: 6
+  cornerIconRadius: 12
+  titleBannerSizePercent: {x: 54, y: 16}
+  titleBannerTopPercent: 27
+  modeBoxPositionPercent: {x: 12, y: 60}
+  modeBoxSizePercent: {x: 19, y: 31}
+  startButtonPositionPercent: {x: 41, y: 70}
+  startButtonSizePercent: {x: 18, y: 17}
+  hudLeftPercent: 3.5
+  coinsHudTopPercent: 17.5
+  timerHudTopPercent: 32
+  hudBoxSizePercent: {x: 22.5, y: 12}
+  cornerIconSizePx: 96
+  cornerIconMarginPx: 12

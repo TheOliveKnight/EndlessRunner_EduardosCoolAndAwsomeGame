@@ -1,26 +1,52 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "DefaultMenuConfig", menuName = "Geometry Slide/Menu Configuration")]
-public class MenuConfigSO : ScriptableObject
+[CreateAssetMenu(fileName = "CustomProjectSettings", menuName = "Geometry Slide/Custom Project Settings", order = 1)]
+public class CustomProjectSettings : ScriptableObject
 {
-    [Header("Text Defaults")]
+    [Header("Game Mode Defaults")]
+    [Tooltip("If true, Infinite Run is selected by default on startup.")]
+    public bool defaultInfiniteRun = true;
+    public float timedModeDurationSeconds = 60f;
+
+    [Header("UI Text Strings")]
     public string gameTitle = "Geometry Slide";
+    public string infiniteModeLabel = "Infinite Run";
+    public string timedModeLabel = "1-Minute Run";
     public string startButtonText = "Start";
-    public string coinLabelPrefix = "Coins Collected: ";
-    public string settingsHeaderText = "Settings";
-    public int defaultStartingCoins = 0;
+    public string coinsTextPrefix = "Coins Collected:";
+    public string infiniteTimerText = "Time in Seconds:";
+    public string timedModeTimerText = "Seconds Remaining:";
 
-    [Header("Background")]
-    public Sprite menuBackgroundSprite;
-    public Color fallbackBackgroundColor = new Color(0.137f, 0.137f, 0.137f, 1f);
+    [Header("Theme Colors")]
+    public Color canvasBackgroundColor = Color.white;
+    public Color primaryPanelYellow = new Color32(255, 230, 41, 255);      // #FFE629
+    public Color panelHighlightBevel = new Color32(255, 245, 130, 255);    // #FFF582
+    public Color panelShadowBevel = new Color32(230, 190, 20, 255);        // #E6BE14
+    public Color cornerBoxCyan = new Color32(41, 242, 235, 255);           // #29F2EB
+    public Color cornerDiamondGray = new Color32(150, 150, 150, 255);      // #969696
+    public Color outlineAndTextBlack = Color.black;
 
-    [Header("Theme Palette")]
-    public Color primaryYellow = new Color(1f, 0.902f, 0.157f, 1f);      // #FFE628
-    public Color bevelHighlightYellow = new Color(1f, 0.953f, 0.502f, 1f); // #FFF380
-    public Color bevelShadowOrange = new Color(0.961f, 0.651f, 0.137f, 1f); // #F5A623
-    public Color settingsButtonGreen = new Color(0.098f, 0.659f, 0.196f, 1f); // #19A832
-    public Color cornerTileCyan = new Color(0.220f, 0.949f, 1f, 1f);     // #38F2FF
+    [Header("Borders & Corner Radii (px)")]
+    public float mainOutlineWidth = 4f;
+    public float diamondOutlineWidth = 2.5f;
+    public float panelCornerRadius = 6f;
+    public float cornerIconRadius = 12f;
 
-    [Header("Initial UI State")]
-    public bool startWithSettingsOpen = false;
+    [Header("Layout Positions & Sizes (% of Screen)")]
+    public Vector2 titleBannerSizePercent = new Vector2(54f, 16f);
+    public float titleBannerTopPercent = 27f;
+
+    public Vector2 modeBoxPositionPercent = new Vector2(12f, 60f);
+    public Vector2 modeBoxSizePercent = new Vector2(19f, 31f);
+
+    public Vector2 startButtonPositionPercent = new Vector2(41f, 70f);
+    public Vector2 startButtonSizePercent = new Vector2(18f, 17f);
+
+    public float hudLeftPercent = 3.5f;
+    public float coinsHudTopPercent = 17.5f;
+    public float timerHudTopPercent = 32f;
+    public Vector2 hudBoxSizePercent = new Vector2(22.5f, 12f);
+
+    public float cornerIconSizePx = 96f;
+    public float cornerIconMarginPx = 12f;
 }

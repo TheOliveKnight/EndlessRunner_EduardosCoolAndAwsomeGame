@@ -1938,7 +1938,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc4c2d48a92c04a86af89c2d2171f48d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  uiDocument: {fileID: 0}
+  uiDocument: {fileID: 1077075070}
+  settings: {fileID: 11400000, guid: ff27983033680401fad03bfe20d4451a, type: 2}
 --- !u!1 &1180288192
 GameObject:
   m_ObjectHideFlags: 0
@@ -2311,6 +2312,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   uiDocument: {fileID: 0}
+  settings: {fileID: 0}
 --- !u!4 &1445528974
 Transform:
   m_ObjectHideFlags: 0
@@ -3126,7 +3128,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8155151927928874918, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: gravityModifier
-      value: 7.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8979234951182944392, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_Name
