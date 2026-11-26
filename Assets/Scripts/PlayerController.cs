@@ -60,6 +60,8 @@ public class PlayerController : MonoBehaviour
            Debug.Log("Has tried to Jump");
            playerRb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
            Debug.Log($"Has tried to Jump and added force {Vector3.up} {jumpForce} {ForceMode.Impulse}");
+           Debug.Log($"Velocity after jump: {playerRb.linearVelocity} | Mass: {playerRb.mass} | Gravity: {Physics.gravity}");
+           Debug.Log($"[OnJump] Object: {gameObject.name} (ID: {GetEntityId()}) | Rb ID: {playerRb.GetEntityId()} | Vel: {playerRb.linearVelocity}");
            isOnGround = false;
            playerAnimator.SetBool("IsGroundedBro", false);
            dirtParticle.Stop();

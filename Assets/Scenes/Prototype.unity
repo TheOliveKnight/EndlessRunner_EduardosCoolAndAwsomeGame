@@ -493,7 +493,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
   obstaclePrefab: {fileID: 6037305776014520280, guid: 9f5dcc9b909a64f6f8a7b16d3fd28687, type: 3}
-  SpawnObstickles: 1
+  SpawnObstickles: 0
 --- !u!114 &301543192
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3068,27 +3068,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2017570880024185939, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.24744
+      value: -2.1114795
       objectReference: {fileID: 0}
     - target: {fileID: 2017570880024185939, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.6010516
+      value: -0.5598049
       objectReference: {fileID: 0}
     - target: {fileID: 2017570880024185939, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.7937636
+      value: -0.83447224
+      objectReference: {fileID: 0}
+    - target: {fileID: 3066027655445819500, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.91743124
       objectReference: {fileID: 0}
     - target: {fileID: 5718459315535345138, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.6056343
+      value: 0.940271
       objectReference: {fileID: 0}
     - target: {fileID: 5718459315535345138, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.6211005
+      value: 4.3144197
       objectReference: {fileID: 0}
     - target: {fileID: 5718459315535345138, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.5199998
+      value: 1.2480755
       objectReference: {fileID: 0}
     - target: {fileID: 5718459315535345138, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3118,9 +3122,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6467160087622216214, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6467160087622216214, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7158745458272208138, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_Center.y
-      value: 1.2
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7428887841647386965, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
+      propertyPath: m_Constraints
+      value: 122
       objectReference: {fileID: 0}
     - target: {fileID: 8155151927928874918, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: jumpForce
@@ -3128,7 +3144,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8155151927928874918, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: gravityModifier
-      value: 0
+      value: 7.5
       objectReference: {fileID: 0}
     - target: {fileID: 8979234951182944392, guid: c763c0720f1bd43799e6c1e63bfd5a23, type: 3}
       propertyPath: m_Name
