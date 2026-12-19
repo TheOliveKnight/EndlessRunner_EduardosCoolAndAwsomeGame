@@ -34,7 +34,7 @@ public class MoveLeft : MonoBehaviour
    // Removes any Obstacle tagged game object if it falls below ground level.
    private void DeleteOutOfScene()
    {
-       if (gameObject.tag == "Obsticale" && transform.position.x < -11)
+       if ((gameObject.tag == ("Obsticale") || gameObject.tag == ("Yellow-Orb")) && transform.position.x < -11)
        {
            Destroy(gameObject);
        }
